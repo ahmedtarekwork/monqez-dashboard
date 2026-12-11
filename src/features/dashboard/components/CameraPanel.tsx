@@ -14,7 +14,7 @@ export default function CameraPanel() {
           </span>
         }
       />
-      <div className="relative flex aspect-video min-h-52 items-end overflow-hidden rounded-xl border border-slate-700 bg-[radial-gradient(ellipse_at_50%_85%,rgba(249,115,22,.32),transparent_35%),linear-gradient(145deg,#18263a,#090f1b)]">
+      <div className="max-w-full relative flex aspect-video min-h-52 items-end overflow-hidden rounded-xl border border-slate-700 bg-[radial-gradient(ellipse_at_50%_85%,rgba(249,115,22,.32),transparent_35%),linear-gradient(145deg,#18263a,#090f1b)]">
         <div
           className="absolute inset-0 opacity-30"
           style={{
