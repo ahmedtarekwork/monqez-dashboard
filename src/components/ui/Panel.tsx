@@ -1,0 +1,1 @@
+export default function Panel({ children, className = '' }) { return <section className={`rounded-2xl border border-slate-800 bg-panel p-5 shadow-xl shadow-black/10 ${className}`}>{children}</section>; }

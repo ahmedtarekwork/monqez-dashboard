@@ -1,0 +1,2 @@
+const styles = { good: 'bg-emerald-400/10 text-emerald-300', warning: 'bg-amber-400/10 text-amber-300', danger: 'bg-red-400/10 text-red-300', info: 'bg-sky-400/10 text-sky-300', success: 'bg-emerald-400/10 text-emerald-300', action: 'bg-slate-700/60 text-slate-300', detected: 'bg-red-400/10 text-red-300' };
+export default function StatusBadge({ tone = 'info', children }) { return <span className={`inline-flex items-center rounded-full px-2.5 py-1 text-[11px] font-bold ${styles[tone] || styles.info}`}>{children}</span>; }
